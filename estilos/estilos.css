@@ -1,0 +1,382 @@
+/* =========================================================
+   MATERA - Estudio de diseño de producto
+   Hoja de estilos propia (se carga después de bootstrap.min.css)
+   Paleta: grafito #1F1F1F / #3B3B3B, blanco cálido #F4F1EA / #EAE4DA,
+           gris mineral #B8B3AA
+   ========================================================= */
+
+/* ---------- Fuentes web (igual que EstiloFuenteWeb.css de clase) ---------- */
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fuentes/montserrat.woff2") format("woff2"), url("../fuentes/montserrat-500.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fuentes/montserrat.woff2") format("woff2"), url("../fuentes/montserrat-700.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fuentes/inter.woff2") format("woff2"), url("../fuentes/inter-400.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../fuentes/inter-italic.woff2") format("woff2"), url("../fuentes/inter-400-italic.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fuentes/inter.woff2") format("woff2"), url("../fuentes/inter-700.woff") format("woff");
+}
+
+/* ---------- Base ---------- */
+body {
+  background-color: #F4F1EA;
+  color: #1F1F1F;
+  font-family: "Inter", "Arial", "Helvetica", sans-serif;
+}
+
+/* Títulos: estricto decrecimiento y al menos un 20 % entre niveles */
+h1, h2, h3, h4, h5 {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 700;
+  color: #1F1F1F;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 32px;
+  border-bottom: 1px solid #B8B3AA;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 19px;
+}
+
+/* Enlaces dentro del texto: subrayados y con respuesta al pasar el ratón o al enfocarlos con el teclado */
+section p a, section li a, section dd a {
+  color: #1F1F1F;
+  font-weight: 700;
+}
+
+section p a:hover, section li a:hover, section dd a:hover,
+section p a:focus, section li a:focus, section dd a:focus {
+  color: #F4F1EA;
+  background-color: #1F1F1F;
+}
+
+/* ---------- Cabecera y menú principal ---------- */
+nav {
+  background-color: #F4F1EA;
+  border-bottom: 1px solid #1F1F1F;
+}
+
+.navbar-nav .nav-link {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 500;
+  color: #3B3B3B;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #1F1F1F;
+}
+
+.navbar-nav .nav-link.active {
+  color: #1F1F1F;
+  border-bottom: 2px solid #1F1F1F;
+}
+
+/* Foco con el teclado: fondo invertido, bien visible (va después de .active para ganarle) */
+.navbar-nav .nav-link:focus {
+  color: #F4F1EA;
+  background-color: #1F1F1F;
+}
+
+.dropdown-menu {
+  background-color: #F4F1EA;
+  border: 1px solid #1F1F1F;
+}
+
+.dropdown-item {
+  color: #1F1F1F;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+  color: #F4F1EA;
+  background-color: #1F1F1F;
+}
+
+/* ---------- Secciones ---------- */
+section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.franja {
+  background-color: #EAE4DA;
+}
+
+/* Secciones oscuras en grafito claro: así no se confunden con el pie (#1F1F1F) */
+.oscura {
+  background-color: #3B3B3B;
+  color: #F4F1EA;
+  line-height: 1.7;
+}
+
+.oscura h2, .oscura h3 {
+  color: #F4F1EA;
+}
+
+.oscura h2 {
+  border-bottom: 1px solid #1F1F1F;
+}
+
+.oscura .entradilla {
+  color: #EAE4DA;
+}
+
+.oscura p a {
+  color: #F4F1EA;
+}
+
+.oscura p a:hover, .oscura p a:focus {
+  color: #1F1F1F;
+  background-color: #F4F1EA;
+}
+
+/* Portada: título del sitio sobre una retícula, cerrada con la misma línea que el menú */
+.portada {
+  background-image: url("../imagenes/reticula.svg");
+  border-bottom: 1px solid #1F1F1F;
+}
+
+.titulo-sitio {
+  font-size: 64px;
+  margin-bottom: 8px;
+}
+
+.titulo-sitio span {
+  font-size: 24px;
+  font-weight: 500;
+  color: #3B3B3B;
+}
+
+.lema {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-size: 20px;
+  border-left: 1px solid #B8B3AA;
+  padding-left: 12px;
+}
+
+/* Cabecera de las páginas interiores (misma línea inferior que el menú) */
+.cabecera-pagina {
+  background-image: url("../imagenes/reticula.svg");
+  border-bottom: 1px solid #1F1F1F;
+  padding-top: 40px;
+  padding-bottom: 24px;
+}
+
+.entradilla {
+  font-size: 19px;
+  color: #3B3B3B;
+}
+
+/* ---------- Carrusel ---------- */
+.leyenda {
+  background-color: #1F1F1F;
+  color: #F4F1EA;
+  padding: 12px;
+}
+
+.leyenda h3 {
+  color: #F4F1EA;
+  font-size: 20px;
+}
+
+/* ---------- Bloques de contenido ---------- */
+/* Columnas separadas por líneas, como una retícula visible */
+.columna-linea {
+  border-left: 1px solid #B8B3AA;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+.numero {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #3B3B3B;
+  margin-bottom: 4px;
+}
+
+.cifra {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  margin-bottom: 0;
+}
+
+.figura-borde {
+  border: 1px solid #B8B3AA;
+}
+
+/* Miniaturas de Bootstrap con los colores de la marca (sin blanco puro ni gris frío) */
+.img-thumbnail {
+  background-color: #F4F1EA;
+  border: 1px solid #B8B3AA;
+}
+
+.servicio {
+  margin-bottom: 32px;
+}
+
+.servicio h3 {
+  margin-top: 12px;
+}
+
+.volver {
+  text-align: right;
+  font-size: 15px;
+}
+
+/* Fichas técnicas con lista de definiciones: el término en negrita, sin líneas que dupliquen la del título */
+dl {
+  margin-bottom: 32px;
+}
+
+dt {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 700;
+}
+
+dd {
+  margin-bottom: 16px;
+}
+
+/* Vídeos a todo el ancho de su columna */
+.video {
+  width: 100%;
+  border: 1px solid #1F1F1F;
+  background-color: #1F1F1F;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  display: inline-block;
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 500;
+  color: #F4F1EA;
+  background-color: #1F1F1F;
+  border: 2px solid #1F1F1F;
+  padding: 10px 24px;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.boton:hover, .boton:focus {
+  color: #1F1F1F;
+  background-color: #F4F1EA;
+}
+
+.oscura .boton {
+  color: #1F1F1F;
+  background-color: #F4F1EA;
+  border: 2px solid #F4F1EA;
+}
+
+.oscura .boton:hover, .oscura .boton:focus {
+  color: #F4F1EA;
+  background-color: #1F1F1F;
+}
+
+/* ---------- Formulario de contacto ---------- */
+/* Aire debajo para que, al apilar las columnas, el título siguiente no quede pegado al botón */
+form {
+  margin-bottom: 40px;
+}
+
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo label {
+  display: block;
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.campo input, .campo textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 2px solid #3B3B3B;
+  background-color: #FFFFFF;
+  color: #1F1F1F;
+  font-family: "Inter", "Arial", "Helvetica", sans-serif;
+  font-size: 16px;
+}
+
+.campo input:focus, .campo textarea:focus {
+  border: 2px solid #1F1F1F;
+  background-color: #EAE4DA;
+}
+
+.nota {
+  font-size: 14px;
+  color: #3B3B3B;
+}
+
+/* ---------- Pie de página ---------- */
+footer {
+  background-color: #1F1F1F;
+  color: #F4F1EA;
+  padding-top: 32px;
+  padding-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.pie-titulo {
+  font-family: "Montserrat", "Arial", "Helvetica", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  color: #F4F1EA;
+  margin-bottom: 8px;
+}
+
+footer a {
+  color: #F4F1EA;
+}
+
+footer a:hover, footer a:focus {
+  color: #1F1F1F;
+  background-color: #F4F1EA;
+}
+
+.pie-legal {
+  border-top: 1px solid #3B3B3B;
+  padding-top: 12px;
+  color: #B8B3AA;
+}

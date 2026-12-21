@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://materaestudio.es/sitemap.xml

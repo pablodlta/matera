@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Estudio de diseño de producto | MATERA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="diseño de producto, diseño industrial, estudio de diseño, prototipado, modelado 3D, ecodiseño, Cádiz">
+    <meta name="description" content="Estudio de diseño de producto en Cádiz con taller propio: modelado 3D, diseño para fabricación, prototipado y documentación técnica.">
+    <meta name="author" content="Pablo de la Torre Aragón">
+    <meta name="geo.region" content="ES-CA">
+    <meta name="geo.placename" content="Cádiz">
+    <meta name="geo.position" content="36.529700;-6.292000">
+    <meta name="ICBM" content="36.529700, -6.292000">
+    <link href="estilos/bootstrap.min.css" rel="stylesheet">
+    <link href="estilos/estilos.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Cabecera con el menú principal -->
+    <header>
+      <nav class="navbar navbar-expand-md" data-bs-theme="light">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><img src="imagenes/matera-imagotipo.svg" alt="MATERA" class="d-inline-block align-text-top" height="28" width="184"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir el menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Proyectos</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="proyectos.html">Todos los proyectos</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#koky">Koky</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#aerostream">AeroStream</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#flatpack">FlatPack</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#ucachew">UCAchew</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#animacion">Animación 3D</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Título del sitio -->
+    <section class="portada">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <h1 class="titulo-sitio">MATERA<span class="d-block">Estudio de diseño de producto</span></h1>
+            <p class="lema">Materia, función y fabricación</p>
+            <p class="entradilla">Diseñamos productos físicos en Cádiz y los probamos en nuestro propio taller. Del boceto a los planos para pedir los moldes, con el primer prototipo en 4 semanas de media.</p>
+            <p><a class="boton me-3" href="proyectos.html">Ver proyectos</a> <a class="boton" href="contacto.html">Contactar</a></p>
+          </div>
+          <div class="col-lg-4 d-none d-lg-block">
+            <img src="imagenes/matera-isotipo.svg" class="d-block w-100" alt="Símbolo de MATERA">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrusel de proyectos -->
+    <section>
+      <div class="container">
+        <h2 class="visually-hidden">Proyectos del estudio</h2>
+        <div id="carruselPortada" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselPortada" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carruselPortada" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carruselPortada" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+            <button type="button" data-bs-target="#carruselPortada" data-bs-slide-to="3" aria-label="Diapositiva 4"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <picture>
+                <source media="(min-width:768px)" srcset="imagenes/carrusel/koky.jpg">
+                <source media="(min-width:576px)" srcset="imagenes/carrusel/koky-m.jpg">
+                <img src="imagenes/carrusel/koky-p.jpg" class="d-block w-100" alt="Perfume Koky Perro sobre un banco de madera junto a su caja, con un perro descansando al fondo">
+              </picture>
+              <div class="carousel-caption d-none d-md-block leyenda">
+                <h3>Koky: envase y dispensador</h3>
+                <p>Aluminio embutido y núcleo de polipropileno separable para su reciclaje.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source media="(min-width:768px)" srcset="imagenes/carrusel/aerostream.jpg">
+                <source media="(min-width:576px)" srcset="imagenes/carrusel/aerostream-m.jpg">
+                <img src="imagenes/carrusel/aerostream-p.jpg" class="d-block w-100" alt="Batidora AeroStream sobre la encimera de una cocina, junto a su vaso cerrado para llevar">
+              </picture>
+              <div class="carousel-caption d-none d-md-block leyenda">
+                <h3>AeroStream: batidora modular</h3>
+                <p>Se desmonta por completo y tiene un 42 % menos de huella de carbono.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source media="(min-width:768px)" srcset="imagenes/carrusel/flatpack.jpg">
+                <source media="(min-width:576px)" srcset="imagenes/carrusel/flatpack-m.jpg">
+                <img src="imagenes/carrusel/flatpack-p.jpg" class="d-block w-100" alt="Separador FlatPack desplegado como puesto de teletrabajo en un salón">
+              </picture>
+              <div class="carousel-caption d-none d-md-block leyenda">
+                <h3>FlatPack: mobiliario modular</h3>
+                <p>Un biombo plegable que se convierte en puesto de teletrabajo.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <picture>
+                <source media="(min-width:768px)" srcset="imagenes/carrusel/ucachew.jpg">
+                <source media="(min-width:576px)" srcset="imagenes/carrusel/ucachew-m.jpg">
+                <img src="imagenes/carrusel/ucachew-p.jpg" class="d-block w-100" alt="Perro jugando con el juguete UCAchew en un parque">
+              </picture>
+              <div class="carousel-caption d-none d-md-block leyenda">
+                <h3>UCAchew: juguete canino</h3>
+                <p>Material elegido con el método de Ashby para resistir la mordida.</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselPortada" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselPortada" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enfoque del estudio -->
+    <section class="franja">
+      <div class="container">
+        <h2>Nuestro enfoque</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="columna-linea">
+              <h3>Materia</h3>
+              <p>Elegimos cada material por sus propiedades, su comportamiento en el uso y su destino al final de la vida útil del producto.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="columna-linea">
+              <h3>Función</h3>
+              <p>Partimos del uso real. La ergonomía, el montaje y el mantenimiento se comprueban con prototipos antes de fijar la forma.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="columna-linea">
+              <h3>Fabricación</h3>
+              <p>Diseñamos pensando en cómo se va a producir. Procesos, tolerancias, embalaje y transporte forman parte del proyecto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vídeo del proceso -->
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5">
+            <h2>Cómo trabajamos</h2>
+            <p>Cada proyecto recorre el mismo camino: entender el problema, idear, desarrollar en 3D, prototipar y preparar la fabricación.</p>
+            <p>Trabajamos por fases cortas, con presupuesto cerrado para cada una. Al final de cada fase te entregamos un resultado concreto (bocetos, modelo 3D, prototipo o planos), lo revisamos contigo y decidimos juntos el siguiente paso.</p>
+            <p>Prototipamos pronto y a menudo en nuestro propio taller. Un objeto en la mano resuelve dudas que un render no aclara: el agarre, el peso, el montaje o el tacto de cada material.</p>
+            <p>En este vídeo puedes ver ese proceso aplicado a Koky: boceto, impresión 3D, pintura y etiquetado del prototipo.</p>
+            <p><a href="servicios.html">Conoce nuestros servicios</a></p>
+          </div>
+          <div class="col-lg-7">
+            <video class="video" controls preload="none" poster="imagenes/videos/proceso.jpg">
+              <source src="videos/proceso.mp4" type="video/mp4">
+              <source src="videos/proceso.webm" type="video/webm">
+              Tu navegador no puede reproducir este vídeo.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos destacados -->
+    <section class="franja">
+      <div class="container">
+        <h2>Proyectos destacados</h2>
+        <div class="row">
+          <div class="col-6 col-lg-3">
+            <figure class="figure">
+              <a href="proyectos.html#koky"><img src="imagenes/proyectos/koky.jpg" class="img-fluid img-thumbnail" alt="Koky: ver la ficha del proyecto"></a>
+              <figcaption class="figure-caption"><strong>Koky</strong><br>Envase y dispensador</figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3">
+            <figure class="figure">
+              <a href="proyectos.html#aerostream"><img src="imagenes/proyectos/aerostream.jpg" class="img-fluid img-thumbnail" alt="AeroStream: ver la ficha del proyecto"></a>
+              <figcaption class="figure-caption"><strong>AeroStream</strong><br>Pequeño electrodoméstico</figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3">
+            <figure class="figure">
+              <a href="proyectos.html#flatpack"><img src="imagenes/proyectos/flatpack.jpg" class="img-fluid img-thumbnail" alt="FlatPack: ver la ficha del proyecto"></a>
+              <figcaption class="figure-caption"><strong>FlatPack</strong><br>Mobiliario modular</figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3">
+            <figure class="figure">
+              <a href="proyectos.html#ucachew"><img src="imagenes/proyectos/ucachew.jpg" class="img-fluid img-thumbnail" alt="UCAchew: ver la ficha del proyecto"></a>
+              <figcaption class="figure-caption"><strong>UCAchew</strong><br>Producto para mascotas</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="text-center"><a class="boton" href="proyectos.html">Ver todos los proyectos</a></p>
+      </div>
+    </section>
+
+    <!-- Llamada a la acción -->
+    <section class="oscura">
+      <div class="container text-center">
+        <h2>¿Tienes un producto en mente?</h2>
+        <p class="entradilla">Te respondemos en 48 horas laborables y la primera reunión es gratuita.</p>
+        <p><a class="boton" href="contacto.html">Contactar con el estudio</a></p>
+      </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <p class="pie-titulo">MATERA</p>
+            <p>Estudio de diseño de producto.<br>Materia, función y fabricación.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="pie-titulo">Contacto</p>
+            <p>11001 Cádiz, España<br><a href="mailto:contacto@materaestudio.es">contacto@materaestudio.es</a></p>
+          </div>
+          <div class="col-md-4">
+            <p class="pie-titulo">Navegación</p>
+            <p><a href="nosotros.html">Nosotros</a> · <a href="servicios.html">Servicios</a> · <a href="proyectos.html">Proyectos</a> · <a href="galeria.html">Galería</a> · <a href="contacto.html">Contacto</a></p>
+          </div>
+        </div>
+        <p class="pie-legal">&copy; 2026 MATERA · Pablo de la Torre Aragón. Contenidos bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="nofollow">Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0</a>. <a href="creditos.html">Créditos</a></p>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

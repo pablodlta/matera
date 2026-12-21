@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Contacto: cuéntanos tu proyecto | MATERA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="contacto, presupuesto de diseño, estudio de diseño de producto, Cádiz">
+    <meta name="description" content="Contacta con MATERA, estudio de diseño de producto en Cádiz. Te respondemos en 48 horas laborables y la primera reunión es gratuita.">
+    <meta name="author" content="Pablo de la Torre Aragón">
+    <meta name="geo.region" content="ES-CA">
+    <meta name="geo.placename" content="Cádiz">
+    <meta name="geo.position" content="36.529700;-6.292000">
+    <meta name="ICBM" content="36.529700, -6.292000">
+    <link href="estilos/bootstrap.min.css" rel="stylesheet">
+    <link href="estilos/estilos.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Cabecera con el menú principal -->
+    <header>
+      <nav class="navbar navbar-expand-md" data-bs-theme="light">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><img src="imagenes/matera-imagotipo.svg" alt="MATERA" class="d-inline-block align-text-top" height="28" width="184"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir el menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Proyectos</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="proyectos.html">Todos los proyectos</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#koky">Koky</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#aerostream">AeroStream</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#flatpack">FlatPack</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#ucachew">UCAchew</a></li>
+                  <li><a class="dropdown-item" href="proyectos.html#animacion">Animación 3D</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Cabecera de la página -->
+    <section class="cabecera-pagina">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <h1>Contacto</h1>
+            <p class="entradilla">Cuéntanos tu idea. Te respondemos en un plazo de 48 horas laborables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario y datos de contacto -->
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <h2>Escríbenos</h2>
+            <p>Cuéntanos en pocas líneas qué quieres conseguir, para quién es el producto y en qué plazo te gustaría tenerlo. Si tienes bocetos o fotos, puedes adjuntarlos en el correo que se abrirá al enviar el formulario.</p>
+            <form action="mailto:contacto@materaestudio.es" method="post" enctype="text/plain">
+              <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+              </div>
+              <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+              </div>
+              <div class="campo">
+                <label for="empresa">Empresa (opcional)</label>
+                <input type="text" id="empresa" name="empresa">
+              </div>
+              <div class="campo">
+                <label for="mensaje">Tu proyecto</label>
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+              </div>
+              <p class="nota">Todos los campos son obligatorios salvo los marcados como opcionales. Al enviar el formulario se abrirá tu programa de correo con el mensaje preparado.</p>
+              <p><button type="submit" class="boton">Enviar mensaje</button></p>
+            </form>
+          </div>
+          <div class="col-lg-5">
+            <h2>Datos de contacto</h2>
+            <dl>
+              <dt>Estudio</dt>
+              <dd>MATERA, estudio de diseño de producto</dd>
+              <dt>Dirección</dt>
+              <dd><strong>11001 Cádiz, España</strong><br><a href="https://maps.google.com/?q=C%C3%A1diz" target="_blank" rel="nofollow">Ver en Google Maps</a></dd>
+              <dt>Correo electrónico</dt>
+              <dd><a href="mailto:contacto@materaestudio.es">contacto@materaestudio.es</a></dd>
+              <dt>Horario</dt>
+              <dd>De lunes a viernes, de 9:00 a 14:00</dd>
+            </dl>
+            <p>La primera reunión es gratuita y sin compromiso. Puede ser en el estudio o por videollamada, y basta con que nos cuentes la idea. Si tienes bocetos, fotos o productos de referencia, tráelos.</p>
+            <p>¿Prefieres ver antes nuestro trabajo? Visita la página de <a href="proyectos.html">proyectos</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="franja">
+      <div class="container">
+        <h2>Preguntas frecuentes</h2>
+        <div class="row">
+          <div class="col-lg-6">
+            <dl>
+              <dt>¿Cuánto cuesta diseñar un producto?</dt>
+              <dd>Depende del alcance. Tras la primera reunión enviamos una propuesta cerrada por fases, para que conozcas el coste de cada una antes de empezar.</dd>
+              <dt>¿Cuánto tiempo se tarda?</dt>
+              <dd>Un rediseño suele llevar entre seis y ocho semanas. Un producto nuevo completo suele necesitar entre tres y seis meses hasta llegar a fábrica.</dd>
+              <dt>¿Mi idea está protegida?</dt>
+              <dd>Sí. Firmamos un acuerdo de confidencialidad antes de conocer los detalles, y los derechos del diseño final son tuyos.</dd>
+            </dl>
+          </div>
+          <div class="col-lg-6">
+            <dl>
+              <dt>¿Trabajáis fuera de Cádiz?</dt>
+              <dd>Sí. Casi todas las reuniones son por videollamada y enviamos los prototipos por mensajería a cualquier punto de España.</dd>
+              <dt>¿Podéis encargaros de la fabricación?</dt>
+              <dd>No fabricamos en serie, pero te ponemos en contacto con talleres y fabricantes de confianza y supervisamos las primeras unidades.</dd>
+              <dt>¿Qué necesito para la primera reunión?</dt>
+              <dd>Solo una descripción de tu idea y de quién la va a usar. Con eso preparamos las preguntas adecuadas.</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <p class="pie-titulo">MATERA</p>
+            <p>Estudio de diseño de producto.<br>Materia, función y fabricación.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="pie-titulo">Contacto</p>
+            <p>11001 Cádiz, España<br><a href="mailto:contacto@materaestudio.es">contacto@materaestudio.es</a></p>
+          </div>
+          <div class="col-md-4">
+            <p class="pie-titulo">Navegación</p>
+            <p><a href="nosotros.html">Nosotros</a> · <a href="servicios.html">Servicios</a> · <a href="proyectos.html">Proyectos</a> · <a href="galeria.html">Galería</a> · <a href="contacto.html">Contacto</a></p>
+          </div>
+        </div>
+        <p class="pie-legal">&copy; 2026 MATERA · Pablo de la Torre Aragón. Contenidos bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="nofollow">Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0</a>. <a href="creditos.html">Créditos</a></p>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
